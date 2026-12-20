@@ -1,8 +1,21 @@
-# InterviewPilot
+<div align="center">
+  <img src="./assets/banner.jpg" alt="InterviewPilot — Real-Time Desktop AI Copilot" width="100%" />
 
-**Real-time desktop AI copilot for live interviews, meetings, and presentations.**
+  <br />
 
-Built and maintained by **Yash Prakash** ([@yashpra22](https://github.com/yashpra22)).
+  <h1>InterviewPilot</h1>
+  <p><strong>Real-time desktop AI copilot for live interviews, meetings, and presentations.</strong></p>
+
+  <p>
+    <a href="https://github.com/yashpra22/InterviewPilot/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License: GPL-3.0" /></a>
+    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-0f172a.svg" alt="Platform" />
+    <img src="https://img.shields.io/badge/Electron-30.x-47848F.svg?logo=electron&logoColor=white" alt="Electron" />
+    <img src="https://img.shields.io/badge/STT-Gemini%20Live-4285F4.svg?logo=google&logoColor=white" alt="Gemini Live STT" />
+    <img src="https://img.shields.io/badge/LLM-NVIDIA%20NIM-76B900.svg?logo=nvidia&logoColor=white" alt="NVIDIA NIM" />
+  </p>
+
+  <p>Built and maintained by <strong>Yash Prakash</strong> (<a href="https://github.com/yashpra22">@yashpra22</a>)</p>
+</div>
 
 ---
 
